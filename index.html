@@ -1,0 +1,1464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B1 Speaking — 12 Ready-to-Teach Lesson Plans</title>
+<style>
+  :root{
+    --paper:#fbf9f6; --card:#ffffff; --ink:#1d1b19; --muted:#6b655e;
+    --line:#e5dfd7; --accent:#b4493a; --accent-soft:#f6e9e5;
+    --hot:#b4493a; --lab:#3f6f68; --world:#8a6a2f;
+    --shadow:0 1px 3px rgba(29,27,25,.05),0 8px 24px rgba(29,27,25,.04);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:15.5px; line-height:1.65; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:940px; margin:0 auto; padding:0 28px 100px}
+  h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif; font-weight:600; line-height:1.2; margin:0}
+  p{margin:0 0 12px}
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  /* cover */
+  .cover{padding:78px 0 46px; border-bottom:1px solid var(--line); margin-bottom:40px}
+  .eyebrow{font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); font-weight:700; margin-bottom:18px}
+  .cover h1{font-size:52px; letter-spacing:-.02em; margin-bottom:16px}
+  .cover .sub{font-size:19px; color:var(--muted); max-width:640px; line-height:1.55}
+  .meta{display:flex; flex-wrap:wrap; gap:8px; margin-top:28px}
+  .chip{background:var(--card); border:1px solid var(--line); border-radius:100px; padding:7px 14px; font-size:12.5px; color:var(--muted)}
+  .chip b{color:var(--ink); font-weight:600}
+
+  /* sections */
+  section{margin-bottom:64px; scroll-margin-top:20px}
+  .sec-head{display:flex; align-items:baseline; gap:14px; margin-bottom:22px}
+  .sec-num{font-family:Georgia,serif; font-size:13px; color:var(--accent); font-weight:700; letter-spacing:.08em}
+  h2.sec{font-size:31px; letter-spacing:-.01em}
+  .lead{color:var(--muted); font-size:16px; max-width:720px; margin-bottom:24px}
+
+  .panel{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:26px 28px; box-shadow:var(--shadow); margin-bottom:20px}
+  .panel h3{font-size:19px; margin-bottom:12px}
+
+  table{width:100%; border-collapse:collapse; font-size:14px}
+  th,td{text-align:left; padding:11px 12px; border-bottom:1px solid var(--line); vertical-align:top}
+  th{font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:700; background:#faf7f3}
+  tr:last-child td{border-bottom:none}
+  td:first-child{white-space:nowrap; font-weight:600; color:var(--accent); font-variant-numeric:tabular-nums}
+
+  /* TOC */
+  .toc{display:grid; grid-template-columns:repeat(2,1fr); gap:10px 26px; list-style:none; padding:0; margin:0; counter-reset:toc}
+  .toc li{counter-increment:toc; border-bottom:1px solid var(--line); padding:9px 0; font-size:14px; display:flex; gap:12px; align-items:baseline}
+  .toc li::before{content:counter(toc,decimal-leading-zero); color:var(--accent); font-family:Georgia,serif; font-size:12px; font-weight:700}
+  .toc a{color:var(--ink)}
+  .toc .eng{font-size:10px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-left:auto; white-space:nowrap}
+
+  /* lesson */
+  .lesson{background:var(--card); border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow); overflow:hidden; margin-bottom:34px}
+  .lesson-head{padding:26px 30px 22px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#fffdfb,#fff)}
+  .lesson-top{display:flex; align-items:center; gap:14px; margin-bottom:12px; flex-wrap:wrap}
+  .lesson-no{font-family:Georgia,serif; font-size:13px; font-weight:700; color:var(--accent); letter-spacing:.1em}
+  .tag{font-size:10px; letter-spacing:.09em; text-transform:uppercase; font-weight:700; padding:5px 10px; border-radius:100px}
+  .tag.hot{background:#f7e9e6; color:var(--hot)}
+  .tag.lab{background:#e6f0ed; color:var(--lab)}
+  .tag.world{background:#f4eddc; color:var(--world)}
+  .tag.time{margin-left:auto; color:var(--muted); background:#f3f0ec; letter-spacing:.06em}
+  .lesson h3.title{font-size:27px; letter-spacing:-.01em; margin-bottom:8px}
+  .lesson .goal{font-size:14.5px; color:var(--muted); max-width:760px}
+  .lesson .goal b{color:var(--ink)}
+
+  .lesson-body{padding:8px 30px 30px}
+  .block{padding:20px 0; border-bottom:1px solid var(--line)}
+  .block:last-child{border-bottom:none}
+  .block h4{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); margin-bottom:12px; font-weight:800}
+  .phase{display:flex; gap:16px; margin-bottom:14px}
+  .phase-time{flex:0 0 62px; font-family:Georgia,serif; font-size:13px; font-weight:700; color:var(--muted); padding-top:2px; font-variant-numeric:tabular-nums}
+  .phase-body{flex:1}
+  .phase-name{font-weight:700; font-size:14.5px; margin-bottom:5px}
+  .script{background:#faf7f3; border-left:3px solid var(--accent); border-radius:0 8px 8px 0; padding:12px 16px; margin:9px 0; font-size:14.5px; color:#332f2b}
+  .script::before{content:"Say: "; font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); font-weight:800; font-family:-apple-system,sans-serif}
+  .stage{margin:8px 0 0; padding-left:18px; font-size:14px; color:#45403a}
+  .stage li{margin-bottom:5px}
+
+  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:22px}
+  .pill-list{list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:7px}
+  .pill-list li{background:var(--accent-soft); color:#8c3a2e; font-size:13px; padding:5px 11px; border-radius:6px; font-style:italic}
+  .ladder{display:flex; gap:6px; align-items:center; flex-wrap:wrap; margin:0; padding:0; list-style:none}
+  .ladder li{background:#f3f0ec; border:1px solid var(--line); border-radius:8px; padding:7px 13px; font-size:13px; font-weight:600}
+  .ladder li:last-child{background:var(--accent-soft); border-color:#edd3cb; color:#8c3a2e}
+  .ladder li+li::before{content:"→"; margin-right:12px; color:var(--accent); font-weight:700}
+  .ladder li:first-child::before{content:none}
+
+  .note{background:#f7f4ef; border:1px solid var(--line); border-radius:9px; padding:14px 16px; font-size:13.5px; color:#4a443e}
+  .note b{color:var(--ink)}
+  .note.stall{border-left:3px solid var(--world)}
+  .note.journal{border-left:3px solid var(--lab)}
+
+  .materials{font-size:14px; color:#45403a}
+  .materials ul{margin:0; padding-left:18px}
+  .materials li{margin-bottom:4px}
+
+  .footer{border-top:1px solid var(--line); padding-top:26px; margin-top:60px; font-size:13px; color:var(--muted); text-align:center}
+
+  /* question bank */
+  .qb-intro{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px 26px; margin-bottom:30px; box-shadow:var(--shadow)}
+  .qb-intro p:last-child{margin-bottom:0}
+  .qb-set{margin-bottom:34px; border:1px solid var(--line); border-radius:16px; overflow:hidden; box-shadow:var(--shadow); background:var(--card)}
+  .qb-set-head{display:flex; align-items:center; gap:12px; flex-wrap:wrap; padding:18px 24px; background:#faf7f3; border-bottom:1px solid var(--line)}
+  .qb-set-head .n{font-family:Georgia,serif; font-size:12px; font-weight:700; color:var(--accent); letter-spacing:.1em}
+  .qb-set-head h4{font-family:Georgia,serif; font-size:19px; margin:0}
+  .qb-set-head .hint{margin-left:auto; font-size:12px; color:var(--muted)}
+  .qcard{padding:20px 24px; border-bottom:1px solid var(--line)}
+  .qcard:last-child{border-bottom:none}
+  .qmeta{display:flex; align-items:center; gap:10px; margin-bottom:7px}
+  .qnum{font-family:Georgia,serif; font-size:12px; font-weight:700; color:var(--accent); letter-spacing:.06em}
+  .qlevel{font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); background:#f3f0ec; padding:3px 9px; border-radius:100px}
+  .qtext{font-size:16px; font-weight:700; line-height:1.45; margin:0 0 8px}
+  .qcontext{font-size:13.5px; color:#4a443e; margin:0 0 7px}
+  .qcontext b,.qfollow b{color:var(--accent); font-size:11px; letter-spacing:.06em; text-transform:uppercase; margin-right:4px}
+  .qfollow{font-size:13.5px; color:var(--muted); margin:0 0 11px}
+  .qvocab{background:#faf7f3; border-radius:9px; padding:11px 14px}
+  .qvocab>.vt{font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:var(--lab); font-weight:800; display:block; margin-bottom:6px}
+  .qvocab ul{margin:0; padding:0; list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:4px 22px}
+  .qvocab li{font-size:12.8px; color:#45403a; line-height:1.45}
+  .qvocab li b{color:#8c3a2e; font-style:italic}
+
+  @media (max-width:700px){
+    .cover h1{font-size:38px}
+    .toc{grid-template-columns:1fr}
+    .grid2{grid-template-columns:1fr}
+    .qvocab ul{grid-template-columns:1fr}
+    .lesson-head,.lesson-body{padding-left:20px; padding-right:20px}
+    .phase{flex-direction:column; gap:4px}
+    .phase-time{flex:auto}
+  }
+  @media print{
+    body{background:#fff; font-size:11pt}
+    .wrap{max-width:none; padding:0}
+    .cover{padding-top:0}
+    .lesson{box-shadow:none; break-inside:avoid; page-break-inside:avoid; border:1px solid #ccc}
+    .qcard{break-inside:avoid; page-break-inside:avoid}
+    .qb-set{box-shadow:none}
+    .lesson-head{background:#fff}
+    .panel{box-shadow:none}
+    a{color:inherit; text-decoration:none}
+    h2.sec{break-after:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="cover">
+    <div class="eyebrow">Fluency &amp; Confidence · 1-on-1 · B1</div>
+    <h1>12 Speaking Lessons</h1>
+    <p class="sub">For a 15-year-old who loves to talk, thinks far deeper than she lets on, and gets bored the moment something sounds like school. Every topic is fun on the surface. The thinking happens underneath.</p>
+    <div class="meta">
+      <span class="chip"><b>50 min</b> core + extensions to 60</span>
+      <span class="chip"><b>70%+</b> learner talk time</span>
+      <span class="chip"><b>1</b> feedback point per lesson</span>
+      <span class="chip"><b>3</b> rotating engines</span>
+      <span class="chip"><b>0</b> grammar drills</span>
+    </div>
+  </header>
+
+  <!-- HOW TO USE -->
+  <section id="how">
+    <div class="sec-head"><span class="sec-num">00</span><h2 class="sec">How to use this</h2></div>
+    <p class="lead">The learner never sees a "serious topic." Each lesson starts at gossip level and climbs a ladder: <b>gossip → opinion → principle</b>. She climbs as far as her interest carries her. Your job is to be interesting, not correct.</p>
+
+    <div class="panel">
+      <h3>The 50-minute skeleton</h3>
+      <table>
+        <thead><tr><th>Time</th><th>Segment</th><th>What you do</th></tr></thead>
+        <tbody>
+          <tr><td>0–5</td><td><b>Spike</b></td><td>One silly question, 30-second answers, no wrong answers. Get her mouth moving before her inner critic wakes up.</td></tr>
+          <tr><td>5–12</td><td><b>Gossip rung</b></td><td>Surface chatter. Slip in 5–6 target phrases naturally — <i>use</i> them, never teach them.</td></tr>
+          <tr><td>12–35</td><td><b>Main event</b></td><td>One of three engines. You are the provocateur: push, play devil's advocate, ask "why?" and "what would change your mind?"</td></tr>
+          <tr><td>35–45</td><td><b>The Twist</b></td><td>Pull a depth lever — time, perspective, or stakes. The topic flips; the real thinking happens here.</td></tr>
+          <tr><td>45–50</td><td><b>Recap + Journal</b></td><td>She records her best line. You give <b>one</b> upgrade of something she actually said — not a correction. End on a win.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h3>The three engines</h3>
+      <div class="grid2">
+        <div>
+          <p><span class="tag hot">Hot Takes</span> <b>Defend the ridiculous.</b> She defends an absurd premise while you attack it. Trains opinion, justification, rebuttal, hedging. Language: <i>"I reckon", "ok but", "the thing is", "let's be honest"</i>.</p>
+          <p><span class="tag lab">Human Lab</span> <b>Decode people.</b> Gossip-level psychology; read motives and social dynamics. Trains speculation and comparing perspectives. Language: <i>"I bet", "she's probably", "it seems like", "on the other hand"</i>.</p>
+        </div>
+        <div>
+          <p><span class="tag world">Worlds</span> <b>Build and run a scenario.</b> Imaginary worlds, rules, crises. Trains description, planning, conditionals, negotiation. Language: <i>"what if", "suppose", "I'd have to", "first… then…"</i>.</p>
+          <p><b style="color:var(--accent)">The three depth levers</b><br>
+            <b>Time</b> — past/future versions of the same topic.<br>
+            <b>Perspective</b> — what would a grandma / an alien / the quiet person say?<br>
+            <b>Stakes</b> — now convince me for real, with something to lose.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3>Four rules that matter more than the plans</h3>
+      <ol class="stage" style="font-size:14.5px">
+        <li><b>Don't correct mid-flow.</b> Note the error mentally; deliver one upgrade in Recap. Interrupting kills the fluency you're trying to build.</li>
+        <li><b>Silence is not failure.</b> Drop from an open question to a forced choice: "would you rather A or B?" Then build back up.</li>
+        <li><b>Kill dead topics fast.</b> If a topic flops, abandon it without comment and use an extension question from that lesson. Never rescue it.</li>
+        <li><b>Use the Hot Take Journal.</b> One recorded line per lesson. Revisit all 12 at session 12 — that's the whole course in one arc.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- TOC -->
+  <section id="toc">
+    <div class="sec-head"><span class="sec-num">01</span><h2 class="sec">The 12 sessions</h2></div>
+    <ol class="toc">
+      <li><a href="#s1">The Breakfast Pizza Trial</a><span class="eng">Hot Takes</span></li>
+      <li><a href="#s2">Why Do People Leave You on Read?</a><span class="eng">Human Lab</span></li>
+      <li><a href="#s3">You're the Principal for a Day</a><span class="eng">Worlds</span></li>
+      <li><a href="#s4">School Should Start at 11am</a><span class="eng">Hot Takes</span></li>
+      <li><a href="#s5">The Group Chat</a><span class="eng">Human Lab</span></li>
+      <li><a href="#s6">The Internet Died Yesterday</a><span class="eng">Worlds</span></li>
+      <li><a href="#s7">Vinyl Is Better Than Streaming</a><span class="eng">Hot Takes</span></li>
+      <li><a href="#s8">Why Do We Love Drama?</a><span class="eng">Human Lab</span></li>
+      <li><a href="#s9">A Country Built for 15-Year-Olds</a><span class="eng">Worlds</span></li>
+      <li><a href="#s10">Guilty Pleasures</a><span class="eng">Hot Takes</span></li>
+      <li><a href="#s11">Meeting Your 80-Year-Old Self</a><span class="eng">Human Lab</span></li>
+      <li><a href="#s12">Your Own Talk Show</a><span class="eng">Worlds · Final</span></li>
+      <li><a href="#qbank">Expanded Question Bank <b>(60 questions)</b></a><span class="eng">Reference</span></li>
+    </ol>
+  </section>
+
+  <!-- LESSONS -->
+  <section id="lessons">
+
+    <!-- 1 -->
+    <article class="lesson" id="s1">
+      <div class="lesson-head">
+        <div class="lesson-top"><span class="lesson-no">SESSION 01</span><span class="tag hot">Hot Takes</span><span class="tag time">Depth lever: Time</span></div>
+        <h3 class="title">The Breakfast Pizza Trial</h3>
+        <p class="goal"><b>Goal:</b> She defends an absurd opinion for 60+ seconds without dropping character. First taste of arguing for fun.</p>
+      </div>
+      <div class="lesson-body">
+        <div class="block">
+          <h4>Materials &amp; target phrases</h4>
+          <div class="grid2">
+            <div class="materials"><b>Materials</b><ul><li>3 index cards with the premises below</li><li>Phone for voice memo</li></ul></div>
+            <div><b style="font-size:13px;color:var(--muted)">SLIP IN — DON'T TEACH</b><ul class="pill-list"><li>I reckon…</li><li>the thing is…</li><li>ok but…</li><li>let's be honest…</li></ul></div>
+          </div>
+        </div>
+        <div class="block">
+          <h4>The plan</h4>
+          <div class="phase"><div class="phase-time">0–5</div><div class="phase-body"><div class="phase-name">Spike — Breakfast or dinner?</div><div class="script">Would you rather eat breakfast for dinner or dinner for breakfast? Go. Now defend it in one sentence.</div></div></div>
+          <div class="phase"><div class="phase-time">5–12</div><div class="phase-body"><div class="phase-name">Gossip rung — Weird food</div><div class="script">What's the weirdest thing you actually enjoy eating? I reckon everyone has one.</div><p style="font-size:13.5px;color:var(--muted)">Use her answers to model the phrases naturally. "OK but the thing is, that's basically a dessert."</p></div></div>
+          <div class="phase"><div class="phase-time">12–35</div><div class="phase-body"><div class="phase-name">Main event — The Trial</div><ul class="stage">
+            <li>Premises on cards: <b>"Pizza is a breakfast food."</b> <b>"School should start at noon."</b> <b>"Cats are just tiny lions and we should treat them accordingly."</b></li>
+            <li>She picks one, gets 60 seconds to prepare, then defends it for 3 minutes while you attack: "But that's ridiculous." "Everyone disagrees with you." "Give me one real reason."</li>
+            <li>Round 2 — swap: you defend the opposite <i>badly</i>, and she has to rebut you. Make it weak on purpose so she wins easily.</li>
+          </ul></div></div>
+          <div class="phase"><div class="phase-time">35–45</div><div class="phase-body"><div class="phase-name">The Twist — Time</div><div class="script">OK, half-serious now. What would someone in 1826 say about your breakfast? What would a kid in 2126 say? So who actually decides what's normal?</div><ul class="stage"><li>Ladder landing: gossip about food → opinion about food → <b>who defines "normal"</b>.</li></ul></div></div>
+          <div class="phase"><div class="phase-time">45–50</div><div class="phase-body"><div class="phase-name">Recap + Journal</div><div class="script">What was your strongest line? Record it. — One upgrade: you could say "I reckon pizza is genuinely a breakfast food — hear me out."</div></div></div>
+        </div>
+        <div class="block"><h4>Depth ladder</h4><ul class="ladder"><li>Weird snacks</li><li>Defend a silly take</li><li>Who decides what's normal?</li></ul></div>
+        <div class="block">
+          <div class="note stall"><b>If it stalls:</b> "Which is worse — cereal for dinner or soup for breakfast?" Force a choice, then ask why.</div>
+          <div class="note journal"><b>Journal prompt:</b> "The most ridiculous thing I defended today, and weirdly meant it."</div>
+          <p style="font-size:13.5px;color:var(--muted);margin-top:12px"><b>Extensions (to 60 min):</b> What food do you love that people judge you for? · If your lunch could be named after you, what would it be?</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 2 -->
+    <article class="lesson" id="s2">
+      <div class="lesson-head">
+        <div class="lesson-top"><span class="lesson-no">SESSION 02</span><span class="tag lab">Human Lab</span><span class="tag time">Depth lever: Perspective</span></div>
+        <h3 class="title">Why Do People Leave You on Read?</h3>
+        <p class="goal"><b>Goal:</b> She speculates about motives using hedging language — and notices the gap between action and intention.</p>
+      </div>
+      <div class="lesson-body">
+        <div class="block">
+          <h4>Materials &amp; target phrases</h4>
+          <div class="grid2">
+            <div class="materials"><b>Materials</b><ul><li>3 printed "text thread" cards (write these out)</li><li>Phone for voice memo</li></ul></div>
+            <div><b style="font-size:13px;color:var(--muted)">SLIP IN — DON'T TEACH</b><ul class="pill-list"><li>I bet…</li><li>she's probably…</li><li>it seems like…</li><li>on the other hand…</li></ul></div>
+          </div>
+        </div>
+        <div class="block">
+          <h4>The plan</h4>
+          <div class="phase"><div class="phase-time">0–5</div><div class="phase-body"><div class="phase-name">Spike</div><div class="script">Would you rather be left on read or get a two-word reply? Why?</div></div></div>
+          <div class="phase"><div class="phase-time">5–12</div><div class="phase-body"><div class="phase-name">Gossip rung</div><div class="script">What's the most annoying thing someone does in a group chat? I bet I know what you'll say.</div></div></div>
+          <div class="phase"><div class="phase-time">12–35</div><div class="phase-body"><div class="phase-name">Main event — Text Detective</div><div class="script">Here's a conversation. A: "hey are we still on for saturday?" B: "yeah maybe" A: "ok :)" B: nothing. Why did B say "maybe"?</div><ul class="stage">
+            <li>She gives <b>two</b> possible explanations, then ranks which is more likely and why.</li>
+            <li>You play skeptic: "But maybe they were just busy." "How can you tell?" "What else could it mean?"</li>
+            <li>Round 2 — second card, she invents the entire backstory. Third card optional.</li>
+          </ul></div></div>
+          <div class="phase"><div class="phase-time">35–45</div><div class="phase-body"><div class="phase-name">The Twist — Perspective</div><div class="script">Now read it as B. You <i>are</i> B. Why did you actually leave it? …Feels different from the inside, right? We judge other people by what they do, and ourselves by what we meant.</div></div></div>
+          <div class="phase"><div class="phase-time">45–50</div><div class="phase-body"><div class="phase-name">Recap + Journal</div><div class="script">Best line? Record it. — One upgrade: instead of "she's angry," try "I bet she's probably not angry — it seems like she's just unsure."</div></div></div>
+        </div>
+        <div class="block"><h4>Depth ladder</h4><ul class="ladder"><li>Texting habits</li><li>Why did they do that?</li><li>Action vs. intention</li></ul></div>
+        <div class="block">
+          <div class="note stall"><b>If it stalls:</b> "Use a celebrity or a TV character instead of real people." Removes all personal risk.</div>
+          <div class="note journal"><b>Journal prompt:</b> "A time I read a message completely wrong."</div>
+          <p style="font-size:13.5px;color:var(--muted);margin-top:12px"><b>Extensions:</b> Why do some people need to reply instantly? · Is "typing…" the worst part?</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 3 -->
+    <article class="lesson" id="s3">
+      <div class="lesson-head">
+        <div class="lesson-top"><span class="lesson-no">SESSION 03</span><span class="tag world">Worlds</span><span class="tag time">Depth lever: Stakes</span></div>
+        <h3 class="title">You're the Principal for a Day</h3>
+        <p class="goal"><b>Goal:</b> She explains and defends rules with reasons — under friendly pressure.</p>
+      </div>
+      <div class="lesson-body">
+        <div class="block">
+          <h4>Materials &amp; target phrases</h4>
+          <div class="grid2">
+            <div class="materials"><b>Materials</b><ul><li>Blank paper for her rule list</li><li>Phone for voice memo</li></ul></div>
+            <div><b style="font-size:13px;color:var(--muted)">SLIP IN — DON'T TEACH</b><ul class="pill-list"><li>what if…</li><li>suppose…</li><li>I'd have to…</li><li>first… then…</li></ul></div>
+          </div>
+        </div>
+        <div class="block">
+          <h4>The plan</h4>
+          <div class="phase"><div class="phase-time">0–5</div><div class="phase-body"><div class="phase-name">Spike</div><div class="script">What's one school rule you'd delete right now? One sentence.</div></div></div>
+          <div class="phase"><div class="phase-time">5–12</div><div class="phase-body"><div class="phase-name">Gossip rung</div><div class="script">Tell me about a time a rule made zero sense. What if you were in charge of that?</div></div></div>
+          <div class="phase"><div class="phase-time">12–35</div><div class="phase-body"><div class="phase-name">Main event — Three students, three problems</div><ul class="stage">
+            <li>She writes <b>3 rules</b> for her school.</li>
+            <li>You play 3 students breaking them: "But I need my phone for…" "That's not fair, why should I…" "Everyone else does it." She explains and negotiates each one.</li>
+            <li>Round 2 — "A parent emails you, angry about one of your rules. Reply out loud."</li>
+          </ul></div></div>
+          <div class="phase"><div class="phase-time">35–45</div><div class="phase-body"><div class="phase-name">The Twist — Stakes</div><div class="script">Now convince me. I'm the parent and I think your rules are chaos. Two minutes — and I need to hear myself say "OK, fair."</div><ul class="stage"><li>Ladder landing: annoying rules → her rules → <b>fairness vs. control</b>.</li></ul></div></div>
+          <div class="phase"><div class="phase-time">45–50</div><div class="phase-body"><div class="phase-name">Recap + Journal</div><div class="script">Which rule are you proudest of? Record your best line. — One upgrade: "because I said so" → "the reason I'd make that rule is…"</div></div></div>
+        </div>
+        <div class="block"><h4>Depth ladder</h4><ul class="ladder"><li>Rules I hate</li><li>My rules, defended</li><li>Fairness vs. control</li></ul></div>
+        <div class="block">
+          <div class="note stall"><b>If it stalls:</b> Give her a rule to start — "Rule one: no homework on Fridays. Defend that."</div>
+          <div class="note journal"><b>Journal prompt:</b> "The rule I'd make, and the real reason why."</div>
+          <p style="font-size:13.5px;color:var(--muted);margin-top:12px"><b>Extensions:</b> What's a rule you'd keep exactly as it is? · Should students help make rules?</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 4 -->
+    <article class="lesson" id="s4">
+      <div class="lesson-head">
+        <div class="lesson-top"><span class="lesson-no">SESSION 04</span><span class="tag hot">Hot Takes</span><span class="tag time">Depth lever: Time</span></div>
+        <h3 class="title">School Should Start at 11am</h3>
+        <p class="goal"><b>Goal:</b> Justify a position, then concede a point gracefully — the mark of a genuinely strong speaker.</p>
+      </div>
+      <div class="lesson-body">
+        <div class="block">
+          <h4>Materials &amp; target phrases</h4>
+          <div class="grid2">
+            <div class="materials"><b>Materials</b><ul><li>None. Just the phone for voice memo.</li></ul></div>
+            <div><b style="font-size:13px;color:var(--muted)">SLIP IN — DON'T TEACH</b><ul class="pill-list"><li>ok but…</li><li>I'll give you that…</li><li>granted…</li><li>the thing is…</li></ul></div>
+          </div>
+        </div>
+        <div class="block">
+          <h4>The plan</h4>
+          <div class="phase"><div class="phase-time">0–5</div><div class="phase-body"><div class="phase-name">Spike</div><div class="script">What time is too early to be awake? Be honest.</div></div></div>
+          <div class="phase"><div class="phase-time">5–12</div><div class="phase-body"><div class="phase-name">Gossip rung</div><div class="script">What would you do with an extra hour every morning? Don't say "sleep" — something fun.</div></div></div>
+          <div class="phase"><div class="phase-time">12–35</div><div class="phase-body"><div class="phase-name">Main event — Defend &amp; concede</div><ul class="stage">
+            <li>She defends <b>"school should start at 11am"</b> for 3 minutes.</li>
+            <li>You attack with real points: "Buses run at 7." "Parents work." "What about sports?" She must concede at least one: "OK, I'll give you that, but…".</li>
+            <li>Round 2 — argue the <b>opposite</b>: school should start at 7am. Make it convincing.</li>
+          </ul></div></div>
+          <div class="phase"><div class="phase-time">35–45</div><div class="phase-body"><div class="phase-name">The Twist — Time</div><div class="script"> Would a farmer in 1826 agree with you? What about a teenager in 2126? Who benefits from the rules we have now?</div></div></div>
+          <div class="phase"><div class="phase-time">45–50</div><div class="phase-body"><div class="phase-name">Recap + Journal</div><div class="script">What's the best concession you made today? Record it — conceding well is a power move.</div></div></div>
+        </div>
+        <div class="block"><h4>Depth ladder</h4><ul class="ladder"><li>Mornings I hate</li><li>Defend 11am</li><li>Who benefits from rules?</li></ul></div>
+        <div class="block">
+          <div class="note stall"><b>If it stalls:</b> "Just give me one reason. One. Then we'll add another."</div>
+          <div class="note journal"><b>Journal prompt:</b> "Something I conceded — and why it made my argument stronger."</div>
+          <p style="font-size:13.5px;color:var(--muted);margin-top:12px"><b>Extensions:</b> What would you do with the extra hour? · Is sleep a luxury or a right?</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 5 -->
+    <article class="lesson" id="s5">
+      <div class="lesson-head">
+        <div class="lesson-top"><span class="lesson-no">SESSION 05</span><span class="tag lab">Human Lab</span><span class="tag time">Depth lever: Perspective</span></div>
+        <h3 class="title">The Group Chat</h3>
+        <p class="goal"><b>Goal:</b> She reads social roles and power dynamics with speculative language — and backs claims with evidence.</p>
+      </div>
+      <div class="lesson-body">
+        <div class="block">
+          <h4>Materials &amp; target phrases</h4>
+          <div class="grid2">
+            <div class="materials"><b>Materials</b><ul><li>Printed fake group-chat transcript (6–8 messages)</li><li>Phone for voice memo</li></ul></div>
+            <div><b style="font-size:13px;color:var(--muted)">SLIP IN — DON'T TEACH</b><ul class="pill-list"><li>she's probably…</li><li>I bet…</li><li>on the other hand…</li><li>it seems like…</li></ul></div>
+          </div>
+        </div>
+        <div class="block">
+          <h4>The plan</h4>
+          <div class="phase"><div class="phase-time">0–5</div><div class="phase-body"><div class="phase-name">Spike</div><div class="script">Are you the person who replies first in a group chat or last? Why?</div></div></div>
+          <div class="phase"><div class="phase-time">5–12</div><div class="phase-body"><div class="phase-name">Gossip rung</div><div class="script">What's the most annoying group-chat behaviour? On the other hand, what's the funniest?</div></div></div>
+          <div class="phase"><div class="phase-time">12–35</div><div class="phase-body"><div class="phase-name">Main event — Social Detective</div><ul class="stage">
+            <li>Show the transcript. "Who's the leader? Who's the peacemaker? Who's quietly annoyed? Give me <b>evidence</b>."</li>
+            <li>You push back: "But maybe they're just busy." "What makes you say that?"</li>
+            <li>Round 2 — "Add one message that changes the whole mood. Write it and read it out."</li>
+          </ul></div></div>
+          <div class="phase"><div class="phase-time">35–45</div><div class="phase-body"><div class="phase-name">The Twist — Perspective</div><div class="script">Retell that chat from the quietest person's point of view. Interesting, isn't it? The loudest person isn't always the one with the most power.</div></div></div>
+          <div class="phase"><div class="phase-time">45–50</div><div class="phase-body"><div class="phase-name">Recap + Journal</div><div class="script">Who did you feel most sorry for? Record that line. — One upgrade: "it seems like she's trying to keep everyone happy."</div></div></div>
+        </div>
+        <div class="block"><h4>Depth ladder</h4><ul class="ladder"><li>Chat habits</li><li>Read the room</li><li>Who really has power?</li></ul></div>
+        <div class="block">
+          <div class="note stall"><b>If it stalls:</b> "Use a group chat from a TV show or book — it doesn't have to be real life."</div>
+          <div class="note journal"><b>Journal prompt:</b> "The quiet person in every group — and what they're actually thinking."</div>
+          <p style="font-size:13.5px;color:var(--muted);margin-top:12px"><b>Extensions:</b> Why do some people never reply but always read? · Are you different in group chats vs. one-on-one?</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 6 -->
+    <article class="lesson" id="s6">
+      <div class="lesson-head">
+        <div class="lesson-top"><span class="lesson-no">SESSION 06</span><span class="tag world">Worlds</span><span class="tag time">Depth lever: Time</span></div>
+        <h3 class="title">The Internet Died Yesterday</h3>
+        <p class="goal"><b>Goal:</b> She narrates a sequence and uses conditionals to plan an unfamiliar world.</p>
+      </div>
+      <div class="lesson-body">
+        <div class="block">
+          <h4>Materials &amp; target phrases</h4>
+          <div class="grid2">
+            <div class="materials"><b>Materials</b><ul><li>None. Phone for voice memo.</li></ul></div>
+            <div><b style="font-size:13px;color:var(--muted)">SLIP IN — DON'T TEACH</b><ul class="pill-list"><li>what if…</li><li>I'd have to…</li><li>suppose…</li><li>first… then… after that…</li></ul></div>
+          </div>
+        </div>
+        <div class="block">
+          <h4>The plan</h4>
+          <div class="phase"><div class="phase-time">0–5</div><div class="phase-body"><div class="phase-name">Spike</div><div class="script">First thing you'd do if your phone stopped working forever?</div></div></div>
+          <div class="phase"><div class="phase-time">5–12</div><div class="phase-body"><div class="phase-name">Gossip rung</div><div class="script">What app would you actually miss? Be specific — not "social media," which one?</div></div></div>
+          <div class="phase"><div class="phase-time">12–35</div><div class="phase-body"><div class="phase-name">Main event — Day 1, Week 1, Year 1</div><ul class="stage">
+            <li><b>Day 1:</b> What do you do? <b>Week 1:</b> How do you find out what's happening? <b>Year 1:</b> What's different about school, friends, news?</li>
+            <li>Throw complications: "Your best friend moved abroad. How do you talk to them?" "You need to get somewhere you've never been."</li>
+            <li>Insist on sequencing language: first, then, after that, eventually.</li>
+          </ul></div></div>
+          <div class="phase"><div class="phase-time">35–45</div><div class="phase-body"><div class="phase-name">The Twist — Time</div><div class="script">Would you rather live in 1996 with no internet, or 2096 where it's everywhere? Why? So what do we actually <i>need</i> from technology?</div></div></div>
+          <div class="phase"><div class="phase-time">45–50</div><div class="phase-body"><div class="phase-name">Recap + Journal</div><div class="script">Best line? Record it. — One upgrade: "I'd have to find people" → "first I'd have to find the people I actually trust."</div></div></div>
+        </div>
+        <div class="block"><h4>Depth ladder</h4><ul class="ladder"><li>Apps I'd miss</li><li>Survive the blackout</li><li>What do we need?</li></ul></div>
+        <div class="block">
+          <div class="note stall"><b>If it stalls:</b> "Start with day one. Just one thing you'd do. Then I'll make it harder."</div>
+          <div class="note journal"><b>Journal prompt:</b> "The first thing I'd do without the internet — and what that says about me."</div>
+          <p style="font-size:13.5px;color:var(--muted);margin-top:12px"><b>Extensions:</b> Who would you miss most? · What would become valuable again?</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 7 -->
+    <article class="lesson" id="s7">
+      <div class="lesson-head">
+        <div class="lesson-top"><span class="lesson-no">SESSION 07</span><span class="tag hot">Hot Takes</span><span class="tag time">Depth lever: Perspective</span></div>
+        <h3 class="title">Vinyl Is Better Than Streaming</h3>
+        <p class="goal"><b>Goal:</b> She defends an aesthetic opinion with reasons and examples — taste as an argument, not a shrug.</p>
+      </div>
+      <div class="lesson-body">
+        <div class="block">
+          <h4>Materials &amp; target phrases</h4>
+          <div class="grid2">
+            <div class="materials"><b>Materials</b><ul><li>Optional: a record / cassette / phone as props</li><li>Phone for voice memo</li></ul></div>
+            <div><b style="font-size:13px;color:var(--muted)">SLIP IN — DON'T TEACH</b><ul class="pill-list"><li>I reckon…</li><li>let's be honest…</li><li>the thing is…</li><li>ok but…</li></ul></div>
+          </div>
+        </div>
+        <div class="block">
+          <h4>The plan</h4>
+          <div class="phase"><div class="phase-time">0–5</div><div class="phase-body"><div class="phase-name">Spike</div><div class="script">Which do you care about more: the song or who made it?</div></div></div>
+          <div class="phase"><div class="phase-time">5–12</div><div class="phase-body"><div class="phase-name">Gossip rung</div><div class="script">What music do you listen to that your parents wouldn't recognize? Let's be honest — everyone has something.</div></div></div>
+          <div class="phase"><div class="phase-time">12–35</div><div class="phase-body"><div class="phase-name">Main event — Taste trial</div><ul class="stage">
+            <li>Pick a take: <b>"Vinyl sounds better."</b> <b>"Auto-tune ruined music."</b> <b>"Albums are dead."</b> <b>"Concerts are overrated."</b></li>
+            <li>She defends it for 3 minutes. You push: "That's just nostalgia." "You can't hear the difference." "Prove it."</li>
+            <li>Round 2 — "Now defend a take you secretly disagree with."</li>
+          </ul></div></div>
+          <div class="phase"><div class="phase-time">35–45</div><div class="phase-body"><div class="phase-name">The Twist — Perspective</div><div class="script">An alien hears your favourite song. Explain why it's good — but you can't use any words they'd know. So is "good" real, or is it all taste?</div></div></div>
+          <div class="phase"><div class="phase-time">45–50</div><div class="phase-body"><div class="phase-name">Recap + Journal</div><div class="script">What's the best reason you gave? Record it. — One upgrade: "it just sounds better" → "the thing is, it makes you pay attention to the whole album."</div></div></div>
+        </div>
+        <div class="block"><h4>Depth ladder</h4><ul class="ladder"><li>Music I love</li><li>Defend a taste</li><li>Is quality real?</li></ul></div>
+        <div class="block">
+          <div class="note stall"><b>If it stalls:</b> "Just tell me one thing you love about it. One thing."</div>
+          <div class="note journal"><b>Journal prompt:</b> "A song I'd play to explain myself."</div>
+          <p style="font-size:13.5px;color:var(--muted);margin-top:12px"><b>Extensions:</b> Does owning music matter? · What's a song you'd never skip?</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 8 -->
+    <article class="lesson" id="s8">
+      <div class="lesson-head">
+        <div class="lesson-top"><span class="lesson-no">SESSION 08</span><span class="tag lab">Human Lab</span><span class="tag time">Depth lever: Stakes</span></div>
+        <h3 class="title">Why Do We Love Drama?</h3>
+        <p class="goal"><b>Goal:</b> She analyses her own behaviour with self-aware language — intellectual, personal, and completely non-preachy.</p>
+      </div>
+      <div class="lesson-body">
+        <div class="block">
+          <h4>Materials &amp; target phrases</h4>
+          <div class="grid2">
+            <div class="materials"><b>Materials</b><ul><li>None. Phone for voice memo.</li></ul></div>
+            <div><b style="font-size:13px;color:var(--muted)">SLIP IN — DON'T TEACH</b><ul class="pill-list"><li>I bet…</li><li>it seems like…</li><li>on the other hand…</li><li>part of me…</li></ul></div>
+          </div>
+        </div>
+        <div class="block">
+          <h4>The plan</h4>
+          <div class="phase"><div class="phase-time">0–5</div><div class="phase-body"><div class="phase-name">Spike</div><div class="script">Do you ever secretly enjoy it when there's drama? Be honest. I won't judge.</div></div></div>
+          <div class="phase"><div class="phase-time">5–12</div><div class="phase-body"><div class="phase-name">Gossip rung</div><div class="script">What's the most dramatic thing you've seen at school? Just the facts — then we'll analyse.</div></div></div>
+          <div class="phase"><div class="phase-time">12–35</div><div class="phase-body"><div class="phase-name">Main event — The Drama Lab</div><ul class="stage">
+            <li>"Why do people love gossip?" She gives <b>three</b> reasons, then ranks them.</li>
+            <li>You push: "But that makes us nosy." "Is it just boredom?" "What does it give us?"</li>
+            <li>Round 2 — "Now analyse <i>yourself</i>. Why do you like it? What do you get out of it?" Push gently: "Is it about feeling important? Being in the know?"</li>
+          </ul></div></div>
+          <div class="phase"><div class="phase-time">35–45</div><div class="phase-body"><div class="phase-name">The Twist — Stakes</div><div class="script">Now imagine the drama is about your best friend. Still fun? Where's the line between caring about someone and just being nosy?</div></div></div>
+          <div class="phase"><div class="phase-time">45–50</div><div class="phase-body"><div class="phase-name">Recap + Journal</div><div class="script">What surprised you about your own answer? Record it. — One upgrade: "it's fun" → "part of me likes knowing something before everyone else."</div></div></div>
+        </div>
+        <div class="block"><h4>Depth ladder</h4><ul class="ladder"><li>My favourite drama</li><li>Why we all love it</li><li>Caring vs. nosiness</li></ul></div>
+        <div class="block">
+          <div class="note stall"><b>If it stalls:</b> "Talk about a TV show or a celebrity instead — no personal stuff needed."</div>
+          <div class="note journal"><b>Journal prompt:</b> "Why I like drama — an honest answer."</div>
+          <p style="font-size:13.5px;color:var(--muted);margin-top:12px"><b>Extensions:</b> When does gossip become harmful? · Why do we feel guilty about enjoying it?</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 9 -->
+    <article class="lesson" id="s9">
+      <div class="lesson-head">
+        <div class="lesson-top"><span class="lesson-no">SESSION 09</span><span class="tag world">Worlds</span><span class="tag time">Depth lever: Time</span></div>
+        <h3 class="title">A Country Built for 15-Year-Olds</h3>
+        <p class="goal"><b>Goal:</b> She worldbuilds and states values explicitly — what she makes up reveals what she cares about.</p>
+      </div>
+      <div class="lesson-body">
+        <div class="block">
+          <h4>Materials &amp; target phrases</h4>
+          <div class="grid2">
+            <div class="materials"><b>Materials</b><ul><li>Blank paper for her country</li><li>Phone for voice memo</li></ul></div>
+            <div><b style="font-size:13px;color:var(--muted)">SLIP IN — DON'T TEACH</b><ul class="pill-list"><li>suppose…</li><li>there'd be…</li><li>I'd make…</li><li>what if…</li></ul></div>
+          </div>
+        </div>
+        <div class="block">
+          <h4>The plan</h4>
+          <div class="phase"><div class="phase-time">0–5</div><div class="phase-body"><div class="phase-name">Spike</div><div class="script">If you could make one law today, what would it be?</div></div></div>
+          <div class="phase"><div class="phase-time">5–12</div><div class="phase-body"><div class="phase-name">Gossip rung</div><div class="script">What's the best thing about being 15? What's the worst?</div></div></div>
+          <div class="phase"><div class="phase-time">12–35</div><div class="phase-body"><div class="phase-name">Main event — Build the country</div><ul class="stage">
+            <li>Name, <b>3 laws</b>, 1 holiday, 1 national food, school system.</li>
+            <li>You ask: "Why that law?" "What happens if someone breaks it?" "Who's in charge?"</li>
+            <li>Round 2 — "A 40-year-old moves there. What do they hate about it?"</li>
+          </ul></div></div>
+          <div class="phase"><div class="phase-time">35–45</div><div class="phase-body"><div class="phase-name">The Twist — Time</div><div class="script">Your country in 2126 — what's changed? What stayed exactly the same? So what do humans always need, whatever happens?</div></div></div>
+          <div class="phase"><div class="phase-time">45–50</div><div class="phase-body"><div class="phase-name">Recap + Journal</div><div class="script">Which law says the most about you? Record it. — One upgrade: "no school" → "suppose school was optional — there'd have to be somewhere else to learn."</div></div></div>
+        </div>
+        <div class="block"><h4>Depth ladder</h4><ul class="ladder"><li>Fantasy country</li><li>Laws &amp; reasons</li><li>What humans always need</li></ul></div>
+        <div class="block">
+          <div class="note stall"><b>If it stalls:</b> "Start with the name and the national food. Those are easy."</div>
+          <div class="note journal"><b>Journal prompt:</b> "My country's most important law — and what it says about me."</div>
+          <p style="font-size:13.5px;color:var(--muted);margin-top:12px"><b>Extensions:</b> What would the national anthem be? · Would you actually want to live there?</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 10 -->
+    <article class="lesson" id="s10">
+      <div class="lesson-head">
+        <div class="lesson-top"><span class="lesson-no">SESSION 10</span><span class="tag hot">Hot Takes</span><span class="tag time">Depth lever: Stakes</span></div>
+        <h3 class="title">Guilty Pleasures</h3>
+        <p class="goal"><b>Goal:</b> She defends a position under friendly pressure — and discovers that <i>who</i> is listening changes what she says.</p>
+      </div>
+      <div class="lesson-body">
+        <div class="block">
+          <h4>Materials &amp; target phrases</h4>
+          <div class="grid2">
+            <div class="materials"><b>Materials</b><ul><li>None. Phone for voice memo.</li></ul></div>
+            <div><b style="font-size:13px;color:var(--muted)">SLIP IN — DON'T TEACH</b><ul class="pill-list"><li>let's be honest…</li><li>I reckon…</li><li>ok but…</li><li>hear me out…</li></ul></div>
+          </div>
+        </div>
+        <div class="block">
+          <h4>The plan</h4>
+          <div class="phase"><div class="phase-time">0–5</div><div class="phase-body"><div class="phase-name">Spike</div><div class="script">What's a song you'd never admit to liking in public?</div></div></div>
+          <div class="phase"><div class="phase-time">5–12</div><div class="phase-body"><div class="phase-name">Gossip rung</div><div class="script">What do you like that people would judge you for? Any category — music, food, a show.</div></div></div>
+          <div class="phase"><div class="phase-time">12–35</div><div class="phase-body"><div class="phase-name">Main event — Guilty Pleasure Court</div><ul class="stage">
+            <li>She picks one and defends it while you play the cruel critic: "That's embarrassing." "You only like it because everyone else does." "Name one good thing about it."</li>
+            <li>Round 2 — <b>steelman:</b> "Defend something <i>I</i> like that you hate. Make me feel good about it."</li>
+          </ul></div></div>
+          <div class="phase"><div class="phase-time">35–45</div><div class="phase-body"><div class="phase-name">The Twist — Stakes</div><div class="script">Now you're on a date with someone who loves that song. Defend it differently. Why does who's listening change what we say?</div></div></div>
+          <div class="phase"><div class="phase-time">45–50</div><div class="phase-body"><div class="phase-name">Recap + Journal</div><div class="script">What's the most honest thing you said today? Record it. — One upgrade: "I don't care what people think" → "let's be honest, I care a bit — but I like it more than I care."</div></div></div>
+        </div>
+        <div class="block"><h4>Depth ladder</h4><ul class="ladder"><li>Embarrassing likes</li><li>Defend under pressure</li><li>Why audience changes us</li></ul></div>
+        <div class="block">
+          <div class="note stall"><b>If it stalls:</b> "Write it down first. Then just read me your first line."</div>
+          <div class="note journal"><b>Journal prompt:</b> "Something I'll never apologize for liking."</div>
+          <p style="font-size:13.5px;color:var(--muted);margin-top:12px"><b>Extensions:</b> Why do we call them "guilty"? · When did you last change your mind about something you liked?</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 11 -->
+    <article class="lesson" id="s11">
+      <div class="lesson-head">
+        <div class="lesson-top"><span class="lesson-no">SESSION 11</span><span class="tag lab">Human Lab</span><span class="tag time">Depth lever: Time</span></div>
+        <h3 class="title">Meeting Your 80-Year-Old Self</h3>
+        <p class="goal"><b>Goal:</b> She imagines and reflects in descriptive language — the intellectual deep end, approached through play.</p>
+      </div>
+      <div class="lesson-body">
+        <div class="block">
+          <h4>Materials &amp; target phrases</h4>
+          <div class="grid2">
+            <div class="materials"><b>Materials</b><ul><li>Phone for voice memo</li></ul></div>
+            <div><b style="font-size:13px;color:var(--muted)">SLIP IN — DON'T TEACH</b><ul class="pill-list"><li>I bet…</li><li>she'd probably…</li><li>I imagine…</li><li>on the other hand…</li></ul></div>
+          </div>
+        </div>
+        <div class="block">
+          <h4>The plan</h4>
+          <div class="phase"><div class="phase-time">0–5</div><div class="phase-body"><div class="phase-name">Spike</div><div class="script">What's something you're sure you'll still love at 80?</div></div></div>
+          <div class="phase"><div class="phase-time">5–12</div><div class="phase-body"><div class="phase-name">Gossip rung</div><div class="script">What would 15-year-old you from five years ago think of you now? Be kind but honest.</div></div></div>
+          <div class="phase"><div class="phase-time">12–35</div><div class="phase-body"><div class="phase-name">Main event — The Interview</div><ul class="stage">
+            <li>She plays her 80-year-old self; you are a curious interviewer: "What was school like when you were young?" "What do you wish you'd known?" "What are you glad you did?"</li>
+            <li>Then <b>swap</b> — you play the 80-year-old self and she interviews you. Let her steer.</li>
+          </ul></div></div>
+          <div class="phase"><div class="phase-time">35–45</div><div class="phase-body"><div class="phase-name">The Twist — Time</div><div class="script">Ask your 80-year-old self one question you really want answered. Now answer it as her. What do you hope more than anything?</div></div></div>
+          <div class="phase"><div class="phase-time">45–50</div><div class="phase-body"><div class="phase-name">Recap + Journal</div><div class="script">What did your future self say that surprised you? Record it. — One upgrade: "I'll be happy" → "I imagine I'll be proud of the risks I took."</div></div></div>
+        </div>
+        <div class="block"><h4>Depth ladder</h4><ul class="ladder"><li>Still love at 80?</li><li>Interview across time</li><li>What do I hope for?</li></ul></div>
+        <div class="block">
+          <div class="note stall"><b>If it stalls:</b> "Make her fictional. She doesn't have to be you at all."</div>
+          <div class="note journal"><b>Journal prompt:</b> "One thing my 80-year-old self wants me to know."</div>
+          <p style="font-size:13.5px;color:var(--muted);margin-top:12px"><b>Extensions:</b> What would she want you to stop doing? · What would she tell you to keep doing?</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 12 -->
+    <article class="lesson" id="s12">
+      <div class="lesson-head">
+        <div class="lesson-top"><span class="lesson-no">SESSION 12</span><span class="tag world">Worlds</span><span class="tag time">Depth lever: Stakes + Time · Final</span></div>
+        <h3 class="title">Your Own Talk Show</h3>
+        <p class="goal"><b>Goal:</b> Capstone — she hosts, interviews, handles a curveball, and sees her own arc across all 12 sessions.</p>
+      </div>
+      <div class="lesson-body">
+        <div class="block">
+          <h4>Materials &amp; target phrases</h4>
+          <div class="grid2">
+            <div class="materials"><b>Materials</b><ul><li>All 12 journal entries (voice memos or written lines)</li><li>Phone for the final recording</li></ul></div>
+            <div><b style="font-size:13px;color:var(--muted)">RECYCLE EVERYTHING</b><ul class="pill-list"><li>tell me about…</li><li>what happened next?</li><li>let's be honest…</li><li>ok but…</li></ul></div>
+          </div>
+        </div>
+        <div class="block">
+          <h4>The plan</h4>
+          <div class="phase"><div class="phase-time">0–5</div><div class="phase-body"><div class="phase-name">Spike</div><div class="script">Who's your dream guest — and why that person?</div></div></div>
+          <div class="phase"><div class="phase-time">5–12</div><div class="phase-body"><div class="phase-name">Gossip rung</div><div class="script">What do you want to be famous for? What would your show be called?</div></div></div>
+          <div class="phase"><div class="phase-time">12–35</div><div class="phase-body"><div class="phase-name">Main event — She hosts</div><ul class="stage">
+            <li>30-second intro, then she interviews you as a <b>character of her choosing</b> (a celebrity, a 15-year-old from 1999, her future self — her call).</li>
+            <li>You stay in character and give her material to work with. She handles one curveball: "What's something you've changed your mind about?"</li>
+            <li>She closes with a signature sign-off. Record the whole thing.</li>
+          </ul></div></div>
+          <div class="phase"><div class="phase-time">35–45</div><div class="phase-body"><div class="phase-name">The Twist — Stakes + Time</div><div class="script">It's 10 years later. Who do you interview now? What do you ask them? — Now let's go back through your journal. Read all 12 lines. Pick your favourite.</div></div></div>
+          <div class="phase"><div class="phase-time">45–50</div><div class="phase-body"><div class="phase-name">Final Recap</div><div class="script">Record a two-minute "letter to my 15-year-old self." That's the last entry. Listen back to the first one. Hear the difference?</div></div></div>
+        </div>
+        <div class="block"><h4>Depth ladder</h4><ul class="ladder"><li>Host a show</li><li>Interview &amp; improvise</li><li>See your own arc</li></ul></div>
+        <div class="block">
+          <div class="note stall"><b>If it stalls:</b> "Pick an easy guest — a celebrity you know loads about." Remove the improv pressure.</div>
+          <div class="note journal"><b>Final journal entry:</b> "A letter to my 15-year-old self." Compare it to session 1's recording.</div>
+          <p style="font-size:13.5px;color:var(--muted);margin-top:12px"><b>Success signals to listen for:</b> "I used to think X but now…" · unprompted phrases from earlier sessions · a follow-up question she asks <i>you</i>.</p>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- QUESTION BANK -->
+  <section id="qbank">
+    <div class="sec-head"><span class="sec-num">02</span><h2 class="sec">Expanded Question Bank</h2></div>
+    <div class="qb-intro">
+      <p class="lead" style="margin-bottom:12px">Sixty ready-to-use questions — five per session, grouped by topic. Every question follows the same format: the <b>question</b>, a short <b>context</b> line explaining when and why to ask it, a <b>follow-up</b> to keep her talking, and a <b>vocabulary</b> box with terms and plain-English definitions. Use these to replace a dead question mid-lesson, extend a session to 60 minutes, or pull a quick warm-up before you start.</p>
+      <p style="font-size:13px;color:var(--muted);margin:0"><b>How to use the vocabulary:</b> say the words naturally in your own answer first — never announce them as a "vocabulary lesson." The definitions are here for <i>you</i>, so you know what you're slipping in and can answer if she asks.</p>
+    </div>
+
+    <!-- SET 1 -->
+    <div class="qb-set" id="qb1">
+      <div class="qb-set-head"><span class="n">SET 01</span><h4>The Breakfast Pizza Trial</h4><span class="tag hot">Hot Takes</span><span class="hint">Defending an opinion</span></div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q1.1</span><span class="qlevel">Spike</span></div>
+        <p class="qtext">Would you rather eat breakfast for dinner or dinner for breakfast?</p>
+        <p class="qcontext"><b>Context:</b> A zero-stakes forced choice to open the session. There is no correct answer, which makes it safe to speak immediately.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Okay — but give me one reason. Just one."</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>breakfast</b> — the first meal of the day</li>
+          <li><b>dinner</b> — the main meal in the evening</li>
+          <li><b>I reckon</b> — I think / I believe (casual)</li>
+          <li><b>weird</b> — unusual or strange</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q1.2</span><span class="qlevel">Gossip rung</span></div>
+        <p class="qtext">What's the strangest thing you actually enjoy eating — and what would your friends say about it?</p>
+        <p class="qcontext"><b>Context:</b> Moves from a forced choice to her real life. Everyone has a guilty food; naming it builds trust and gets her talking in specifics.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Do you eat it in front of people, or only alone?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>guilty pleasure</b> — something you enjoy but feel slightly embarrassed about</li>
+          <li><b>strangest</b> — most unusual</li>
+          <li><b>judge</b> — to form an opinion about someone</li>
+          <li><b>actually</b> — really; used to emphasise the truth</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q1.3</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">"Pizza is a breakfast food." Defend it for one minute — give me one serious reason and one completely silly one.</p>
+        <p class="qcontext"><b>Context:</b> The core Hot Take. Asking for both a serious and a silly reason lets her stay playful while still practising justification.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Now tell me why you don't actually believe it."</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>defend</b> — to give reasons why something is right</li>
+          <li><b>the thing is</b> — the important point is…</li>
+          <li><b>reason</b> — why something happens or why you think something</li>
+          <li><b>ridiculous</b> — so silly it's funny</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q1.4</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">School should start at noon. Make me believe you — even though you probably don't agree.</p>
+        <p class="qcontext"><b>Context:</b> A second premise with a bit more substance. Arguing a position she doesn't hold is the purest fluency exercise: no emotional investment, just language.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Okay, now argue the opposite. Which was easier?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>noon</b> — 12 o'clock in the middle of the day</li>
+          <li><b>make me believe</b> — convince me</li>
+          <li><b>the opposite</b> — the completely different or conflicting idea</li>
+          <li><b>convince</b> — to make someone agree with you</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q1.5</span><span class="qlevel">The Twist · Time</span></div>
+        <p class="qtext">What would someone in 1826 say about your breakfast? And a kid in 2126?</p>
+        <p class="qcontext"><b>Context:</b> The depth lever. Same topic, two distant time periods — it turns a food chat into a question about how "normal" changes.</p>
+        <p class="qfollow"><b>Follow-up:</b> "So who actually decides what's normal?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>century</b> — a period of 100 years</li>
+          <li><b>normal</b> — what most people do or expect</li>
+          <li><b>imagine</b> — to picture something in your mind</li>
+          <li><b>decide</b> — to choose after thinking</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <!-- SET 2 -->
+    <div class="qb-set" id="qb2">
+      <div class="qb-set-head"><span class="n">SET 02</span><h4>Why Do People Leave You on Read?</h4><span class="tag lab">Human Lab</span><span class="hint">Speculating about motives</span></div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q2.1</span><span class="qlevel">Spike</span></div>
+        <p class="qtext">Would you rather be left on read or get a two-word reply? Why?</p>
+        <p class="qcontext"><b>Context:</b> A quick, emotionally familiar choice that gets a reason out of her in under 30 seconds.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Which one makes you imagine the worse story?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>leave someone on read</b> — to see a message and not reply</li>
+          <li><b>reply</b> — an answer to a message</li>
+          <li><b>rather</b> — used to choose between two options</li>
+          <li><b>imagine</b> — to picture a possible situation</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q2.2</span><span class="qlevel">Gossip rung</span></div>
+        <p class="qtext">What's the most annoying thing someone does in a group chat?</p>
+        <p class="qcontext"><b>Context:</b> Safe, funny territory that naturally produces examples she can analyse later. "I bet…" fits perfectly here.</p>
+        <p class="qfollow"><b>Follow-up:</b> "I bet you've done one of those yourself, haven't you?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>annoying</b> — slightly irritating</li>
+          <li><b>I bet</b> — I'm fairly sure</li>
+          <li><b>group chat</b> — a conversation with several people at once</li>
+          <li><b>actually</b> — in reality</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q2.3</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">A: "Are we still on for Saturday?" B: "Yeah maybe." A: "ok :)" B: nothing. Why did B say "maybe"?</p>
+        <p class="qcontext"><b>Context:</b> The Text Detective card. Present it exactly as written — the vagueness is the point. She has to read between the lines.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Give me two possible explanations. Then tell me which one you believe and why."</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>vague</b> — unclear or not specific</li>
+          <li><b>explanation</b> — a reason that makes something clear</li>
+          <li><b>probably</b> — likely, but not certain</li>
+          <li><b>it seems like</b> — it appears that</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q2.4</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">A friend replies "fine" with a full stop after you apologise. What is really going on?</p>
+        <p class="qcontext"><b>Context:</b> A second detective card at a slightly higher emotional temperature. Full stops in messages are a genuinely fascinating B1-level topic.</p>
+        <p class="qfollow"><b>Follow-up:</b> "What would you text back to make it better?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>full stop</b> — the punctuation mark at the end of a sentence</li>
+          <li><b>apologise</b> — to say you're sorry</li>
+          <li><b>hint</b> — a small sign suggesting something</li>
+          <li><b>tone</b> — the feeling or attitude in someone's words</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q2.5</span><span class="qlevel">The Twist · Perspective</span></div>
+        <p class="qtext">Now read that first conversation as B. You <i>are</i> B. Why did you leave it?</p>
+        <p class="qcontext"><b>Context:</b> The perspective flip. Reading the same thread from the inside reveals the gap between action and intention — the real intellectual payload of the session.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Does it feel different from the inside? Why?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>perspective</b> — the way you see something from your position</li>
+          <li><b>intention</b> — what you meant to do</li>
+          <li><b>on the other hand</b> — used to give an opposite view</li>
+          <li><b>judge</b> — to decide if something is good or bad</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <!-- SET 3 -->
+    <div class="qb-set" id="qb3">
+      <div class="qb-set-head"><span class="n">SET 03</span><h4>You're the Principal for a Day</h4><span class="tag world">Worlds</span><span class="hint">Explaining rules &amp; decisions</span></div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q3.1</span><span class="qlevel">Spike</span></div>
+        <p class="qtext">What's one school rule you'd delete right now? One sentence.</p>
+        <p class="qcontext"><b>Context:</b> Instant buy-in — she already has opinions about school rules. The one-sentence limit keeps it fast.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Who does that rule help — and who does it annoy?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>rule</b> — an official instruction about what you must or mustn't do</li>
+          <li><b>delete</b> — to remove completely</li>
+          <li><b>right now</b> — immediately</li>
+          <li><b>annoy</b> — to irritate someone</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q3.2</span><span class="qlevel">Gossip rung</span></div>
+        <p class="qtext">Tell me about a time a rule made zero sense. What were you trying to do?</p>
+        <p class="qcontext"><b>Context:</b> A personal story, not an abstract opinion. Narrating a specific incident loosens her up before the heavy lifting.</p>
+        <p class="qfollow"><b>Follow-up:</b> "What would have been a fairer rule?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>make sense</b> — to be logical or reasonable</li>
+          <li><b>fair</b> — treating people equally and reasonably</li>
+          <li><b>incident</b> — something that happened</li>
+          <li><b>zero</b> — none at all (casual emphasis)</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q3.3</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">You're principal. A student says the uniform is uncomfortable and refuses to wear it. What do you say?</p>
+        <p class="qcontext"><b>Context:</b> A concrete problem to solve out loud. She has to explain, negotiate, and keep a decision while staying human.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Now I'm that student. Convince me."</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>uniform</b> — the same clothes everyone must wear</li>
+          <li><b>uncomfortable</b> — not physically easy or pleasant</li>
+          <li><b>refuse</b> — to say you won't do something</li>
+          <li><b>I'd have to</b> — I would need to</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q3.4</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">A parent emails you: "Your new rule is chaos." Write your reply out loud.</p>
+        <p class="qcontext"><b>Context:</b> Adds a real audience and a little pressure. Replying out loud practises tone and politeness while defending a position.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Did you sound like a principal, or like a teenager?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>chaos</b> — complete confusion and disorder</li>
+          <li><b>reply</b> — to answer a message</li>
+          <li><b>polite</b> — behaving in a respectful way</li>
+          <li><b>explain</b> — to make something clear</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q3.5</span><span class="qlevel">The Twist · Stakes</span></div>
+        <p class="qtext">Convince me — I think your rules are chaos. Two minutes, and I need to hear myself say "OK, fair."</p>
+        <p class="qcontext"><b>Context:</b> The stakes lever. The goal isn't to win; it's to make her build a case with reasons instead of assertions.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Which reason actually worked on me?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>convince</b> — to make someone agree</li>
+          <li><b>reason</b> — a fact or idea that supports your view</li>
+          <li><b>assertion</b> — a strong statement without proof</li>
+          <li><b>fair</b> — reasonable and equal for everyone</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <!-- SET 4 -->
+    <div class="qb-set" id="qb4">
+      <div class="qb-set-head"><span class="n">SET 04</span><h4>School Should Start at 11am</h4><span class="tag hot">Hot Takes</span><span class="hint">Justifying &amp; conceding</span></div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q4.1</span><span class="qlevel">Spike</span></div>
+        <p class="qtext">What time is too early to be awake? Be honest.</p>
+        <p class="qcontext"><b>Context:</b> A simple, relatable opener that invites exaggeration. "Be honest" removes the pressure to give a sensible answer.</p>
+        <p class="qfollow"><b>Follow-up:</b> "What time would you choose if nobody could judge you?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>awake</b> — not sleeping</li>
+          <li><b>honest</b> — telling the truth</li>
+          <li><b>too early</b> — earlier than is reasonable</li>
+          <li><b>judge</b> — to criticise or form an opinion</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q4.2</span><span class="qlevel">Gossip rung</span></div>
+        <p class="qtext">What would you do with an extra hour every morning? Don't say "sleep."</p>
+        <p class="qcontext"><b>Context:</b> The ban on "sleep" forces imagination and specific detail — exactly the kind of answer that builds descriptive fluency.</p>
+        <p class="qfollow"><b>Follow-up:</b> "What would you do with that hour in ten years?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>extra</b> — more than usual</li>
+          <li><b>routine</b> — the things you do regularly in the same order</li>
+          <li><b>imagine</b> — to picture something</li>
+          <li><b>specific</b> — clear and detailed, not general</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q4.3</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">"School should start at 11am." Give me your strongest argument — then concede one point to me.</p>
+        <p class="qcontext"><b>Context:</b> Two skills in one: justify, then concede. Conceding gracefully is a hallmark of a confident speaker, not a weak one.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Which point did you give me — and why wasn't that a defeat?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>argument</b> — reasons supporting an opinion</li>
+          <li><b>concede</b> — to admit the other person has a point</li>
+          <li><b>I'll give you that</b> — I admit that part is true</li>
+          <li><b>granted</b> — admittedly; yes, that's true</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q4.4</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">Now argue the opposite: school should start at 7am. Make it convincing.</p>
+        <p class="qcontext"><b>Context:</b> Switching sides forces her to generate reasons she wouldn't naturally think of — a powerful fluency stretch.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Which side was harder? Why?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>opposite</b> — completely different</li>
+          <li><b>convincing</b> — able to make someone believe</li>
+          <li><b>benefit</b> — an advantage or good result</li>
+          <li><b>the thing is</b> — the key point is…</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q4.5</span><span class="qlevel">The Twist · Time</span></div>
+        <p class="qtext">Would a farmer in 1826 agree with your 11am idea? What about a teenager in 2126?</p>
+        <p class="qcontext"><b>Context:</b> Time travel as an intellectual lever. The same opinion lands differently in different eras, which reveals who rules actually serve.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Who benefits from the rules we have now?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>farmer</b> — someone who grows food or keeps animals</li>
+          <li><b>agree</b> — to have the same opinion</li>
+          <li><b>benefit</b> — to gain an advantage</li>
+          <li><b>decide</b> — to choose</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <!-- SET 5 -->
+    <div class="qb-set" id="qb5">
+      <div class="qb-set-head"><span class="n">SET 05</span><h4>The Group Chat</h4><span class="tag lab">Human Lab</span><span class="hint">Analysing social dynamics</span></div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q5.1</span><span class="qlevel">Spike</span></div>
+        <p class="qtext">Are you the person who replies first in a group chat or last?</p>
+        <p class="qcontext"><b>Context:</b> A self-observation question with a built-in identity hook. Teenagers love categorising themselves.</p>
+        <p class="qfollow"><b>Follow-up:</b> "What does that say about you?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>reply</b> — to answer a message</li>
+          <li><b>group chat</b> — a chat with several people</li>
+          <li><b>first / last</b> — before / after everyone else</li>
+          <li><b>observe</b> — to notice something</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q5.2</span><span class="qlevel">Gossip rung</span></div>
+        <p class="qtext">What's the most annoying group-chat behaviour? And the funniest?</p>
+        <p class="qcontext"><b>Context:</b> Two-sided question — negative then positive — keeps the tone playful and stops the session turning into a complaint.</p>
+        <p class="qfollow"><b>Follow-up:</b> "On the other hand, which one do you secretly do yourself?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>behaviour</b> — the way someone acts</li>
+          <li><b>annoying</b> — irritating</li>
+          <li><b>on the other hand</b> — from the opposite point of view</li>
+          <li><b>secretly</b> — in a way nobody else knows</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q5.3</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">Read this chat: A: "guys we need to talk" · B: "?" · C: "is everything ok?" Who's in charge here — and why?</p>
+        <p class="qcontext"><b>Context:</b> The Social Detective card. She must back a claim with evidence from the text, not just guess.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Show me the exact word that makes you think that."</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>in charge</b> — having control or power</li>
+          <li><b>evidence</b> — a fact that supports your idea</li>
+          <li><b>dramatic</b> — exaggerated and emotional</li>
+          <li><b>it seems like</b> — it appears that</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q5.4</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">Someone who always says "lol" but never adds an opinion — what are they actually doing?</p>
+        <p class="qcontext"><b>Context:</b> A subtle social-reading task. It pushes beyond surface behaviour into motive, which is where an intellectual 15-year-old comes alive.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Are they being polite, lazy, or something else?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>polite</b> — respectful and considerate</li>
+          <li><b>motive</b> — the reason behind an action</li>
+          <li><b>avoid</b> — to stay away from something</li>
+          <li><b>I bet</b> — I'm fairly sure</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q5.5</span><span class="qlevel">The Twist · Perspective</span></div>
+        <p class="qtext">Retell that chat from the quietest person's point of view. Who really had the power?</p>
+        <p class="qcontext"><b>Context:</b> The perspective flip. It lands on a genuinely intellectual idea: visibility isn't the same as influence.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Is the loudest person always the leader?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>quietest</b> — saying the least</li>
+          <li><b>influence</b> — the power to affect people</li>
+          <li><b>visible</b> — easy to notice</li>
+          <li><b>perspective</b> — a point of view</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <!-- SET 6 -->
+    <div class="qb-set" id="qb6">
+      <div class="qb-set-head"><span class="n">SET 06</span><h4>The Internet Died Yesterday</h4><span class="tag world">Worlds</span><span class="hint">Narrating &amp; planning</span></div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q6.1</span><span class="qlevel">Spike</span></div>
+        <p class="qtext">First thing you'd do if your phone stopped working forever?</p>
+        <p class="qcontext"><b>Context:</b> Dramatic but playful hypothetical. "Forever" makes it vivid without being scary.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Who would you go and find?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>forever</b> — for all time, with no end</li>
+          <li><b>hypothetical</b> — imagined, not real</li>
+          <li><b>imagine</b> — to picture something</li>
+          <li><b>stop working</b> — to break or no longer function</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q6.2</span><span class="qlevel">Gossip rung</span></div>
+        <p class="qtext">Which app would you actually miss? Be specific — not "social media," which one?</p>
+        <p class="qcontext"><b>Context:</b> The "be specific" instruction upgrades a lazy answer into a detailed one. Specificity is fluency.</p>
+        <p class="qfollow"><b>Follow-up:</b> "What would you do instead of it?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>miss</b> — to feel the absence of something</li>
+          <li><b>specific</b> — precise and detailed</li>
+          <li><b>instead</b> — as an alternative</li>
+          <li><b>actually</b> — really, if you're honest</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q6.3</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">Day one without the internet: how do you find out what happened in the world?</p>
+        <p class="qcontext"><b>Context:</b> The first planning round. She has to invent a realistic chain of actions, which naturally produces sequencing language.</p>
+        <p class="qfollow"><b>Follow-up:</b> "First you do what? Then what? Then?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>find out</b> — to discover information</li>
+          <li><b>first / then / after that</b> — words for sequencing</li>
+          <li><b>news</b> — information about recent events</li>
+          <li><b>neighbour</b> — a person who lives near you</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q6.4</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">One year later, your best friend has moved abroad. How do you stay friends?</p>
+        <p class="qcontext"><b>Context:</b> A complication that adds emotional stakes to the world-building and forces conditional thinking.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Would the friendship still be the same? Why?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>abroad</b> — in another country</li>
+          <li><b>stay friends</b> — to remain friends over time</li>
+          <li><b>what if</b> — suppose that happened</li>
+          <li><b>effort</b> — the energy you put into something</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q6.5</span><span class="qlevel">The Twist · Time</span></div>
+        <p class="qtext">Would you rather live in 1996 with no internet, or 2096 where it's everywhere?</p>
+        <p class="qcontext"><b>Context:</b> A time-based forced choice that turns the scenario into a reflection on what technology actually gives us.</p>
+        <p class="qfollow"><b>Follow-up:</b> "What do we actually need from technology?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>would rather</b> — would prefer</li>
+          <li><b>everywhere</b> — in all places</li>
+          <li><b>depend on</b> — to need something</li>
+          <li><b>need</b> — to require something essential</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <!-- SET 7 -->
+    <div class="qb-set" id="qb7">
+      <div class="qb-set-head"><span class="n">SET 07</span><h4>Vinyl Is Better Than Streaming</h4><span class="tag hot">Hot Takes</span><span class="hint">Taste &amp; aesthetic argument</span></div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q7.1</span><span class="qlevel">Spike</span></div>
+        <p class="qtext">Which do you care about more: the song or who made it?</p>
+        <p class="qcontext"><b>Context:</b> A clean, quick choice that opens a surprisingly deep discussion about art and identity.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Would you still like the song if a stranger made it?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>care about</b> — to think something is important</li>
+          <li><b>artist</b> — someone who creates art or music</li>
+          <li><b>stranger</b> — someone you don't know</li>
+          <li><b>let's be honest</b> — used before saying something truthful</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q7.2</span><span class="qlevel">Gossip rung</span></div>
+        <p class="qtext">What music do you listen to that your parents wouldn't recognise?</p>
+        <p class="qcontext"><b>Context:</b> A generational question. It gives her a safe "us vs. them" position to defend with energy.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Why do you think they don't like it?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>recognise</b> — to know something you've heard before</li>
+          <li><b>generation</b> — people of a similar age</li>
+          <li><b>taste</b> — your personal preference</li>
+          <li><b>genuinely</b> — really, truthfully</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q7.3</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">"Auto-tune ruined music." Defend it — or attack it.</p>
+        <p class="qcontext"><b>Context:</b> A taste take with real emotional fuel. Let her choose a side; either produces strong reasons.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Give me one example that proves your point."</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>ruin</b> — to spoil or damage completely</li>
+          <li><b>example</b> — a specific case that shows your point</li>
+          <li><b>prove</b> — to show something is true</li>
+          <li><b>I reckon</b> — I think</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q7.4</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">Concerts are overrated. Convince me, or tell me why I'm wrong.</p>
+        <p class="qcontext"><b>Context:</b> A second aesthetic premise with a different vocabulary set (crowds, atmosphere, value for money).</p>
+        <p class="qfollow"><b>Follow-up:</b> "What would make a concert worth it for you?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>overrated</b> — not as good as people say</li>
+          <li><b>atmosphere</b> — the feeling of a place</li>
+          <li><b>worth it</b> — good enough for the cost or effort</li>
+          <li><b>ok but</b> — used before disagreeing gently</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q7.5</span><span class="qlevel">The Twist · Perspective</span></div>
+        <p class="qtext">An alien hears your favourite song. Explain why it's good — without words they'd know.</p>
+        <p class="qcontext"><b>Context:</b> A constraint that forces description over evaluation. It lands on the philosophical question: is "good" real, or just taste?</p>
+        <p class="qfollow"><b>Follow-up:</b> "So is quality real, or is it all opinion?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>describe</b> — to say what something is like</li>
+          <li><b>quality</b> — how good something is</li>
+          <li><b>opinion</b> — what you think about something</li>
+          <li><b>the thing is</b> — the important point is…</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <!-- SET 8 -->
+    <div class="qb-set" id="qb8">
+      <div class="qb-set-head"><span class="n">SET 08</span><h4>Why Do We Love Drama?</h4><span class="tag lab">Human Lab</span><span class="hint">Self-aware analysis</span></div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q8.1</span><span class="qlevel">Spike</span></div>
+        <p class="qtext">Do you ever secretly enjoy it when there's drama? Be honest — I won't judge.</p>
+        <p class="qcontext"><b>Context:</b> "I won't judge" is essential here. Without permission, she'll give the sensible answer instead of the true one.</p>
+        <p class="qfollow"><b>Follow-up:</b> "What kind of drama is the most fun?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>drama</b> — emotional conflict or exciting events</li>
+          <li><b>secretly</b> — privately, without telling others</li>
+          <li><b>judge</b> — to criticise someone</li>
+          <li><b>be honest</b> — tell the truth</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q8.2</span><span class="qlevel">Gossip rung</span></div>
+        <p class="qtext">What's the most dramatic thing you've seen at school? Just the facts first.</p>
+        <p class="qcontext"><b>Context:</b> "Just the facts" delays interpretation and gets a clean narrative before analysis begins.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Now — why did everyone enjoy talking about it?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>dramatic</b> — full of strong emotion or action</li>
+          <li><b>facts</b> — things that definitely happened</li>
+          <li><b>gossip</b> — rumours and private information about people</li>
+          <li><b>interpretation</b> — your explanation of what something means</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q8.3</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">Why do people love gossip? Give me three reasons, then rank them.</p>
+        <p class="qcontext"><b>Context:</b> The analytical core. Ranking forces evaluation, not just listing — a genuinely intellectual move disguised as chat.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Which reason do you think is the real one?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>rank</b> — to put things in order of importance</li>
+          <li><b>motive</b> — why someone does something</li>
+          <li><b>boredom</b> — the feeling of having nothing interesting to do</li>
+          <li><b>it seems like</b> — it appears that</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q8.4</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">Now analyse yourself. Why do <i>you</i> like it? What do you get out of it?</p>
+        <p class="qcontext"><b>Context:</b> The brave question. Only ask after three rounds of impersonal analysis — by then it feels safe to turn the lens on herself.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Is it about feeling important? Being in the know?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>analyse</b> — to study something carefully</li>
+          <li><b>in the know</b> — having information others don't</li>
+          <li><b>part of me</b> — one side of my feelings</li>
+          <li><b>get out of</b> — gain from an experience</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q8.5</span><span class="qlevel">The Twist · Stakes</span></div>
+        <p class="qtext">The drama is about your best friend now. Still fun? Where's the line between caring and being nosy?</p>
+        <p class="qcontext"><b>Context:</b> The stakes lever. Personal distance collapses, and she has to articulate an ethical boundary in her own words.</p>
+        <p class="qfollow"><b>Follow-up:</b> "When does caring become interfering?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>nosy</b> — too interested in other people's private lives</li>
+          <li><b>boundary</b> — a limit on what is acceptable</li>
+          <li><b>interfere</b> — to get involved when you shouldn't</li>
+          <li><b>on the other hand</b> — from the opposite view</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <!-- SET 9 -->
+    <div class="qb-set" id="qb9">
+      <div class="qb-set-head"><span class="n">SET 09</span><h4>A Country Built for 15-Year-Olds</h4><span class="tag world">Worlds</span><span class="hint">Worldbuilding &amp; values</span></div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q9.1</span><span class="qlevel">Spike</span></div>
+        <p class="qtext">If you could make one law today, what would it be?</p>
+        <p class="qcontext"><b>Context:</b> Maximum power in one question. No buildup needed — most 15-year-olds already have an answer ready.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Who would be happiest about that law? Who would hate it?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>law</b> — an official rule for a country</li>
+          <li><b>make a law</b> — to create an official rule</li>
+          <li><b>suppose</b> — imagine that</li>
+          <li><b>affect</b> — to influence or change</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q9.2</span><span class="qlevel">Gossip rung</span></div>
+        <p class="qtext">What's the best thing about being 15? What's the worst?</p>
+        <p class="qcontext"><b>Context:</b> A balanced pair that avoids pure complaint. It also gives you the raw material for her country's design.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Which of those would your country fix?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>advantage</b> — a good thing about a situation</li>
+          <li><b>disadvantage</b> — a bad thing about a situation</li>
+          <li><b>fix</b> — to repair or improve</li>
+          <li><b>actually</b> — truthfully</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q9.3</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">Your country needs one national holiday. What is it, and what happens on that day?</p>
+        <p class="qcontext"><b>Context:</b> A creative worldbuilding task with emotional logic — the holiday reveals what she values most.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Why that holiday and not a normal one?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>national</b> — relating to a whole country</li>
+          <li><b>holiday</b> — a special day of celebration</li>
+          <li><b>celebrate</b> — to enjoy a special occasion</li>
+          <li><b>there'd be</b> — there would be</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q9.4</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">A 40-year-old moves to your country. What do they hate about it?</p>
+        <p class="qcontext"><b>Context:</b> An outside perspective that forces her to defend her design and notice its trade-offs.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Would you change the rule for them? Why not?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>trade-off</b> — a compromise where you gain one thing and lose another</li>
+          <li><b>complain</b> — to say you're unhappy about something</li>
+          <li><b>defend</b> — to support with reasons</li>
+          <li><b>change your mind</b> — to decide something differently</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q9.5</span><span class="qlevel">The Twist · Time</span></div>
+        <p class="qtext">Your country in 2126 — what's changed, and what stayed exactly the same?</p>
+        <p class="qcontext"><b>Context:</b> The time lever. Separating what changes from what doesn't gets her to name universal human needs without ever using that phrase.</p>
+        <p class="qfollow"><b>Follow-up:</b> "What do humans always need, whatever happens?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>exactly</b> — precisely</li>
+          <li><b>remain</b> — to stay the same</li>
+          <li><b>universal</b> — true for everyone, everywhere</li>
+          <li><b>whatever happens</b> — no matter what occurs</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <!-- SET 10 -->
+    <div class="qb-set" id="qb10">
+      <div class="qb-set-head"><span class="n">SET 10</span><h4>Guilty Pleasures</h4><span class="tag hot">Hot Takes</span><span class="hint">Defending under pressure</span></div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q10.1</span><span class="qlevel">Spike</span></div>
+        <p class="qtext">What's a song you'd never admit to liking in public?</p>
+        <p class="qcontext"><b>Context:</b> Starts the session with confession energy. Her answer becomes the case she'll defend all lesson.</p>
+        <p class="qfollow"><b>Follow-up:</b> "When did you start liking it?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>admit</b> — to say something true that's slightly embarrassing</li>
+          <li><b>in public</b> — in front of other people</li>
+          <li><b>guilty pleasure</b> — something you enjoy but feel shy about</li>
+          <li><b>let's be honest</b> — truthfully</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q10.2</span><span class="qlevel">Gossip rung</span></div>
+        <p class="qtext">What do you like that people would judge you for? Any category.</p>
+        <p class="qcontext"><b>Context:</b> Widening from music to everything makes the answer more personal and more likely to be honest.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Who exactly would judge you — and are they right?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>category</b> — a group of similar things</li>
+          <li><b>judge</b> — to form a negative opinion</li>
+          <li><b>embarrassing</b> — making you feel awkward or ashamed</li>
+          <li><b>I reckon</b> — I think</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q10.3</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">"That's embarrassing." Answer the critic — give me one real reason you like it.</p>
+        <p class="qcontext"><b>Context:</b> You play the cruel critic. The pressure is pretend, so she can practise defending without real stakes.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Hear me out — can you say that before your reason?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>critic</b> — someone who finds fault</li>
+          <li><b>hear me out</b> — let me explain before you judge</li>
+          <li><b>reason</b> — why you think something</li>
+          <li><b>ok but</b> — used to push back gently</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q10.4</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">Defend something <i>I</i> like that you hate. Make me feel good about it.</p>
+        <p class="qcontext"><b>Context:</b> The steelman round. Arguing for the other side builds cognitive flexibility and is genuinely fun when done with a straight face.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Did you surprise yourself?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>steelman</b> — to argue the other side as strongly as possible</li>
+          <li><b>surprise</b> — to feel something unexpected</li>
+          <li><b>genuinely</b> — really</li>
+          <li><b>the thing is</b> — the key point is…</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q10.5</span><span class="qlevel">The Twist · Stakes</span></div>
+        <p class="qtext">You're on a date with someone who loves that song. Defend it differently now.</p>
+        <p class="qcontext"><b>Context:</b> The stakes lever through audience change. Same opinion, different social goal — she has to adapt tone and content.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Why does who's listening change what you say?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>audience</b> — the people listening</li>
+          <li><b>adapt</b> — to change to fit a situation</li>
+          <li><b>tone</b> — the feeling in your voice or words</li>
+          <li><b>sincere</b> — honest and genuine</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <!-- SET 11 -->
+    <div class="qb-set" id="qb11">
+      <div class="qb-set-head"><span class="n">SET 11</span><h4>Meeting Your 80-Year-Old Self</h4><span class="tag lab">Human Lab</span><span class="hint">Imagining &amp; reflecting</span></div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q11.1</span><span class="qlevel">Spike</span></div>
+        <p class="qtext">What's something you're sure you'll still love at 80?</p>
+        <p class="qcontext"><b>Context:</b> A gentle time-travel opener. "Sure" invites confidence and a short, clear answer.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Why that one — what does it give you?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>sure</b> — certain</li>
+          <li><b>still</b> — continuing to</li>
+          <li><b>I imagine</b> — I picture it like this</li>
+          <li><b>last</b> — to continue over time</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q11.2</span><span class="qlevel">Gossip rung</span></div>
+        <p class="qtext">What would 15-year-old you from five years ago think of you now?</p>
+        <p class="qcontext"><b>Context:</b> A smaller time jump first. It's easier to imagine a recent past self than a distant future one.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Would they be proud, worried, or confused?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>proud</b> — feeling pleased about an achievement</li>
+          <li><b>confused</b> — not understanding</li>
+          <li><b>change</b> — to become different</li>
+          <li><b>on the other hand</b> — from another view</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q11.3</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">You're 80. What was school like when you were young? What are you glad you did?</p>
+        <p class="qcontext"><b>Context:</b> She plays her future self while you interview. Role-play removes self-consciousness and lets big thoughts come out sideways.</p>
+        <p class="qfollow"><b>Follow-up:</b> "What do you wish you'd known?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>glad</b> — happy about something</li>
+          <li><b>wish</b> — to want something that didn't happen</li>
+          <li><b>regret</b> — to feel sorry about something you did</li>
+          <li><b>she'd probably</b> — she would probably</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q11.4</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">Now I'm 80 and you're the interviewer. Ask me one question you really want answered.</p>
+        <p class="qcontext"><b>Context:</b> The role reversal. Asking a good question is a fluency skill in its own right — and it reveals what she actually cares about.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Why did you ask me that one?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>interviewer</b> — the person asking questions</li>
+          <li><b>curious</b> — wanting to know more</li>
+          <li><b>wonder</b> — to ask yourself about something</li>
+          <li><b>answer</b> — a reply to a question</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q11.5</span><span class="qlevel">The Twist · Time</span></div>
+        <p class="qtext">Ask your 80-year-old self one question. Now answer it as her. What do you hope more than anything?</p>
+        <p class="qcontext"><b>Context:</b> The deepest moment in the course. Asking and answering as the same person across a lifetime is advanced thinking made simple through play.</p>
+        <p class="qfollow"><b>Follow-up:</b> "What did she say that surprised you?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>hope</b> — to want something good to happen</li>
+          <li><b>reflect</b> — to think deeply about something</li>
+          <li><b>matter</b> — to be important</li>
+          <li><b>advice</b> — a suggestion about what to do</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <!-- SET 12 -->
+    <div class="qb-set" id="qb12">
+      <div class="qb-set-head"><span class="n">SET 12</span><h4>Your Own Talk Show</h4><span class="tag world">Worlds</span><span class="hint">Hosting &amp; synthesising</span></div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q12.1</span><span class="qlevel">Spike</span></div>
+        <p class="qtext">Who's your dream guest — and why that person?</p>
+        <p class="qcontext"><b>Context:</b> Opens the capstone with the one question nobody needs prompting to answer. The "why" turns fandom into reasoning.</p>
+        <p class="qfollow"><b>Follow-up:</b> "What's the first question you'd ask them?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>guest</b> — someone invited to appear</li>
+          <li><b>dream</b> — perfect or ideal</li>
+          <li><b>interview</b> — a conversation to find out about someone</li>
+          <li><b>tell me about</b> — used to invite a story</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q12.2</span><span class="qlevel">Gossip rung</span></div>
+        <p class="qtext">What do you want to be famous for? What would your show be called?</p>
+        <p class="qcontext"><b>Context:</b> Identity play. Naming the show gives her ownership of the whole session and a reason to stay in character.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Who would be your regular guest?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>famous</b> — known by many people</li>
+          <li><b>regular</b> — happening again and again</li>
+          <li><b>title</b> — the name of something</li>
+          <li><b>sign off</b> — the way you end a show</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q12.3</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">Open your show in 30 seconds. Then interview me as a character of your choosing.</p>
+        <p class="qcontext"><b>Context:</b> The capstone performance. Let her pick who you are — a celebrity, a 15-year-old from 1999, her future self. Ownership drives fluency.</p>
+        <p class="qfollow"><b>Follow-up:</b> "What happened next? Tell me more."</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>introduce</b> — to present something at the start</li>
+          <li><b>character</b> — a person in a story or role-play</li>
+          <li><b>follow-up question</b> — a question based on the last answer</li>
+          <li><b>what happened next?</b> — used to keep a story going</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q12.4</span><span class="qlevel">Main event</span></div>
+        <p class="qtext">Curveball: what's something you've changed your mind about?</p>
+        <p class="qcontext"><b>Context:</b> An unscripted question to handle live. It tests whether she can think on her feet — the ultimate fluency goal.</p>
+        <p class="qfollow"><b>Follow-up:</b> "What changed your mind — a person, or an experience?"</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>change your mind</b> — to decide something differently</li>
+          <li><b>curveball</b> — an unexpected question or problem</li>
+          <li><b>experience</b> — something that happened to you</li>
+          <li><b>I used to think</b> — in the past I believed…</li>
+        </ul></div>
+      </div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qnum">Q12.5</span><span class="qlevel">The Twist · Time + Stakes</span></div>
+        <p class="qtext">It's ten years later. Who do you interview now — and what do you ask them?</p>
+        <p class="qcontext"><b>Context:</b> The final question. It closes the time arc and gives her a future self to speak toward before the journal replay.</p>
+        <p class="qfollow"><b>Follow-up:</b> "Now read me your favourite line from the whole journal."</p>
+        <div class="qvocab"><span class="vt">Vocabulary</span><ul>
+          <li><b>decade</b> — a period of ten years</li>
+          <li><b>look back</b> — to think about the past</li>
+          <li><b>letter</b> — a written message to someone</li>
+          <li><b>since</b> — from a past time until now</li>
+        </ul></div>
+      </div>
+    </div>
+
+  </section>
+
+  <div class="footer">B1 Speaking · 12 sessions · designed for fluency, confidence, and the occasional ridiculous opinion.<br>Print-friendly · one page per session when printed.</div>
+
+</div>
+</body>
+</html>
